@@ -1,0 +1,57 @@
+{
+ "slug": "2027-01-13-faux-support-technique",
+ "musique": "Overload",
+ "beats": [
+  {
+   "duree": 3,
+   "lignes": [
+    "« Votre ordinateur",
+    "est *infecté* »"
+   ],
+   "kicker": "ARNAQUE"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Aucun vrai support",
+    "ne t'appelle *jamais*"
+   ],
+   "num": 1
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Ne laisse personne",
+    "*prendre la main*"
+   ],
+   "num": 2
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Ne paie *rien* en",
+    "cartes cadeaux"
+   ],
+   "num": 3
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Ferme la page,",
+    "*redémarre*"
+   ],
+   "num": 4
+  },
+  {
+   "duree": 3.5,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

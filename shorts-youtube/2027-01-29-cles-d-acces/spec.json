@@ -1,0 +1,49 @@
+{
+ "slug": "2027-01-29-cles-d-acces",
+ "musique": "Apogee",
+ "beats": [
+  {
+   "duree": 3,
+   "lignes": [
+    "Et si le mot de passe",
+    "*disparaissait* ?"
+   ],
+   "kicker": "RÉGLAGE"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Une *clé d'accès*",
+    "se débloque par ton téléphone"
+   ],
+   "num": 1
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Rien à taper,",
+    "rien à *voler*"
+   ],
+   "num": 2
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Active-la là où",
+    "c'est *proposé*"
+   ],
+   "num": 3
+  },
+  {
+   "duree": 3.5,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

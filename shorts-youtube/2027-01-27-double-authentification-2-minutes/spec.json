@@ -1,0 +1,57 @@
+{
+ "slug": "2027-01-27-double-authentification-2-minutes",
+ "musique": "Flow",
+ "beats": [
+  {
+   "duree": 3,
+   "lignes": [
+    "La double *authentification*",
+    "en 2 minutes"
+   ],
+   "kicker": "RÉGLAGE"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Ouvre les réglages de",
+    "*sécurité* du compte"
+   ],
+   "num": 1
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Active la *validation*",
+    "en deux étapes"
+   ],
+   "num": 2
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Choisis une *appli*",
+    "plutôt que le SMS"
+   ],
+   "num": 3
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Note les codes de secours",
+    "*hors* de ta boîte mail"
+   ],
+   "num": 4
+  },
+  {
+   "duree": 3.5,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

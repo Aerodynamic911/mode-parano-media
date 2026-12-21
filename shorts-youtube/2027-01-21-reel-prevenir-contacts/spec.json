@@ -1,0 +1,49 @@
+{
+ "slug": "2027-01-21-reel-prevenir-contacts",
+ "musique": "Overload",
+ "beats": [
+  {
+   "duree": 3,
+   "lignes": [
+    "Ton compte est piraté :",
+    "*préviens* tes contacts"
+   ],
+   "kicker": "DOSSIER"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Par un *autre* canal",
+    "que le compte piraté"
+   ],
+   "num": 1
+  },
+  {
+   "duree": 4,
+   "lignes": [
+    "« Mon compte a été piraté,",
+    "ne clique sur *rien* venant de moi »"
+   ],
+   "num": 2
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Plus ils le savent *vite*,",
+    "moins il y a de victimes"
+   ],
+   "num": 3
+  },
+  {
+   "duree": 3.5,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

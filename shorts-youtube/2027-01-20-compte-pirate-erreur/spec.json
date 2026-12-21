@@ -1,0 +1,53 @@
+{
+ "slug": "2027-01-20-compte-pirate-erreur",
+ "musique": "Liftoff",
+ "beats": [
+  {
+   "duree": 3,
+   "lignes": [
+    "L'erreur après",
+    "un *piratage*"
+   ],
+   "kicker": "DOSSIER"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Ne *réponds* pas",
+    "au pirate"
+   ],
+   "num": 1
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Aucun lien de",
+    "*récupération* reçu"
+   ],
+   "sous": [
+    "Ouvre toi-même le site",
+    "ou l'appli officielle."
+   ],
+   "num": 2
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Ne *paie* rien",
+    "pour « récupérer »"
+   ],
+   "num": 3
+  },
+  {
+   "duree": 3.5,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

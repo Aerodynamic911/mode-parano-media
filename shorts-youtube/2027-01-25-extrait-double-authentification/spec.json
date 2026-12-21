@@ -1,0 +1,57 @@
+{
+ "slug": "2027-01-25-extrait-double-authentification",
+ "musique": "Eclipse",
+ "beats": [
+  {
+   "duree": 3,
+   "lignes": [
+    "Même avec ton mot",
+    "de passe, il est *bloqué*"
+   ],
+   "kicker": "EXTRAIT"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Sans le *deuxième* code,",
+    "le pirate n'entre pas"
+   ],
+   "num": 1
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Préfère une *appli*",
+    "au SMS"
+   ],
+   "num": 2
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Garde les codes de",
+    "secours *à l'abri*"
+   ],
+   "num": 3
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "La vidéo complète",
+    "est sur ma *chaîne*"
+   ],
+   "kicker": "DOSSIER"
+  },
+  {
+   "duree": 3.5,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

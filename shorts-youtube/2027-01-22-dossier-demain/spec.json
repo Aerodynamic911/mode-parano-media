@@ -1,0 +1,50 @@
+{
+ "slug": "2027-01-22-dossier-demain",
+ "musique": "Apogee",
+ "beats": [
+  {
+   "duree": 3,
+   "lignes": [
+    "Demain, 18h15",
+    "le *dossier* complet"
+   ],
+   "kicker": "DEMAIN"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Compte *piraté* :",
+    "les 60 premières minutes"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Sur ma *chaîne*",
+    "YouTube"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Commente *PIRATE*",
+    "sur Instagram"
+   ],
+   "sous": [
+    "Je t'envoie le guide",
+    "en message privé."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

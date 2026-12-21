@@ -1,0 +1,35 @@
+[ACCROCHE]
+Un ami t'écrit : « Ton compte m'envoie des liens bizarres. » Tu essaies de te connecter. Mot de passe refusé. Ton compte vient d'être pris. Et dans l'heure qui vient, ce que tu fais compte plus que tout le reste. Dans cette vidéo, je te donne l'ordre exact des gestes, les erreurs qui aggravent tout, et comment prévenir tes proches sans paniquer.
+
+[CHAPITRE 1 : comment un compte est pris]
+Il y a quatre façons. Un faux message qui te fait entrer ton mot de passe sur une fausse page. Un mot de passe réutilisé, volé dans la fuite de données d'un autre site. Un code de validation que tu as donné à quelqu'un qui t'a appelé ou écrit. Ou un appareil infecté. Dans la plupart des cas, le pirate n'a rien cassé. Il est entré avec une clé que tu lui as donnée sans le savoir.
+
+[CHAPITRE 2 : les signes]
+Les signes sont souvent les mêmes. Ton mot de passe ne marche plus. Tu reçois un e-mail de connexion depuis un lieu inconnu. Une adresse ou un numéro a été modifié sans toi. Ou des messages sont partis, que tu n'as pas écrits. Si tu as un seul de ces signes, agis comme si c'était confirmé.
+
+[CHAPITRE 3 : l'erreur qui aggrave tout]
+Voici l'erreur qui aggrave tout. Ne réponds jamais au pirate. Ne paie jamais pour récupérer ton compte. Et ne clique sur aucun lien de récupération reçu en message. Les vrais messages de récupération passent par le site ou l'appli officiels que tu ouvres toi-même.
+
+[CHAPITRE 4 : les trois premières minutes]
+Les trois premières minutes. Un : si tu peux encore te connecter, change le mot de passe tout de suite, par un mot de passe long et unique. Deux : dans les réglages de sécurité, cherche l'option qui déconnecte les autres appareils, et ferme toutes les sessions ouvertes. Trois : active la double authentification. Si tu ne peux plus te connecter du tout, passe directement au chapitre sur la récupération.
+
+[CHAPITRE 5 : mot de passe et sessions]
+Le nouveau mot de passe doit être différent de tous les autres. Un gestionnaire de mots de passe t'évite d'avoir à le retenir. Ensuite, déconnecte les appareils que tu ne reconnais pas : c'est ce qui coupe l'accès du pirate, s'il est déjà dedans.
+
+[CHAPITRE 6 : la double authentification]
+Même avec ton mot de passe, le pirate est bloqué sans le deuxième code. Quand c'est possible, préfère une application d'authentification au SMS. Et garde les codes de secours dans un endroit sûr, pas dans ta boîte mail.
+
+[CHAPITRE 7 : les portes dérobées]
+Un pirate laisse souvent une porte ouverte. Dans ta messagerie, regarde les règles de redirection et les adresses de transfert, et supprime celles que tu n'as pas créées. Vérifie aussi l'adresse e-mail et le numéro de récupération. Et passe en revue les appareils et les applications reliés à ton compte.
+
+[CHAPITRE 8 : prévenir ses contacts]
+Prévenir tes contacts, par un autre canal que le compte piraté. Un message court, sans honte : « Mon compte a été piraté, ne clique sur rien venant de moi. » Le pirate se sert de ta réputation. Plus vite tes proches le savent, moins il y a de victimes derrière.
+
+[CHAPITRE 9 : si tu as perdu l'accès]
+Si tu as perdu l'accès, utilise la procédure de récupération officielle de la plateforme. Chaque service a une page d'aide pour les comptes piratés : trouve-la depuis son site ou son appli, que tu ouvres toi-même. Jamais depuis un lien reçu. Si la plateforme te demande une pièce d'identité, c'est uniquement sur son site officiel.
+
+[CHAPITRE 10 : les autres comptes]
+Si ton mot de passe était réutilisé ailleurs, change-le aussi ailleurs, en commençant par ta messagerie et ta banque. Surveille tes relevés. Si des coordonnées bancaires étaient accessibles, préviens ta banque tout de suite et fais opposition si besoin. Tu peux aussi déposer plainte, avec toutes les preuves en ta possession. Le site Cybermalveillance point gouv point F R propose des ressources pour t'aider.
+
+[OUTRO]
+Le réflexe final. Un mot de passe unique par compte. La double authentification. Et jamais un code donné à quelqu'un qui t'appelle. Le guide complet pas à pas est sur mon site, et sur Instagram tu peux commenter PIRATE pour le recevoir en message privé. La checklist gratuite est dans ma bio.

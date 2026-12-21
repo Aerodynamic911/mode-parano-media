@@ -1,0 +1,253 @@
+{
+ "slug": "gros-dossier-007-compte-pirate",
+ "dossier_no": "007",
+ "titre_long": "Compte piraté : les 60 premières minutes",
+ "mots_par_seconde": 2.33,
+ "chapitres": [
+  {
+   "id": "accroche",
+   "label": "LE MESSAGE",
+   "scene": "bulles",
+   "titre": [
+    "Le *message* d'un ami"
+   ],
+   "note": "Un matin",
+   "items": [
+    [
+     "lui",
+     "Ton compte m'envoie des liens bizarres."
+    ],
+    [
+     "toi",
+     "Je n'arrive plus à me connecter."
+    ]
+   ],
+   "fin": "Ton compte vient d'être pris.",
+   "cues": [
+    "Ton compte m'envoie",
+    "Mot de passe refusé",
+    "Ton compte vient d'être pris"
+   ]
+  },
+  {
+   "id": "c1",
+   "label": "CHAPITRE 1 · COMMENT UN COMPTE EST PRIS",
+   "scene": "cartes",
+   "titre": [
+    "Quatre *façons* d'entrer"
+   ],
+   "items": [
+    [
+     "FAUSSE PAGE",
+     "Un faux message te fait saisir ton mot de passe."
+    ],
+    [
+     "MOT DE PASSE RÉUTILISÉ",
+     "Volé dans la fuite d'un autre site."
+    ],
+    [
+     "CODE DONNÉ",
+     "Un code de validation confié à quelqu'un."
+    ],
+    [
+     "APPAREIL INFECTÉ",
+     "Un logiciel malveillant sur ton téléphone ou ton ordinateur."
+    ]
+   ],
+   "cues": [
+    "Un faux message",
+    "Un mot de passe réutilisé",
+    "Un code de validation",
+    "Ou un appareil infecté"
+   ]
+  },
+  {
+   "id": "c2",
+   "label": "CHAPITRE 2 · LES SIGNES",
+   "scene": "liste",
+   "titre": [
+    "Les *signes* qui ne trompent pas"
+   ],
+   "items": [
+    "Ton mot de passe ne marche plus.",
+    "Un e-mail de connexion depuis un lieu inconnu.",
+    "Une adresse ou un numéro modifié sans toi.",
+    "Des messages envoyés que tu n'as pas écrits."
+   ],
+   "cues": [
+    "Ton mot de passe ne marche plus",
+    "Tu reçois un e-mail",
+    "Une adresse ou un numéro",
+    "Ou des messages"
+   ]
+  },
+  {
+   "id": "c3",
+   "label": "CHAPITRE 3 · L'ERREUR QUI AGGRAVE TOUT",
+   "scene": "mot",
+   "mot": "JAMAIS",
+   "items": [
+    "Répondre au pirate.",
+    "Payer pour « récupérer ».",
+    "Cliquer sur un lien de récupération reçu."
+   ],
+   "cues": [
+    "Ne réponds jamais",
+    "Ne paie jamais",
+    "Et ne clique sur aucun"
+   ]
+  },
+  {
+   "id": "c4",
+   "label": "CHAPITRE 4 · LES TROIS PREMIÈRES MINUTES",
+   "scene": "liste",
+   "titre": [
+    "Les *3 premières minutes*"
+   ],
+   "items": [
+    "Change le mot de passe, tout de suite.",
+    "Ferme toutes les sessions ouvertes.",
+    "Active la double authentification."
+   ],
+   "cues": [
+    "Un : si tu peux",
+    "Deux : dans les réglages",
+    "Trois : active"
+   ]
+  },
+  {
+   "id": "c5",
+   "label": "CHAPITRE 5 · MOT DE PASSE ET SESSIONS",
+   "scene": "cartes",
+   "titre": [
+    "Reprendre la *main*"
+   ],
+   "items": [
+    [
+     "MOT DE PASSE",
+     "Long, unique, différent de tous les autres."
+    ],
+    [
+     "SESSIONS",
+     "Déconnecte les appareils que tu ne reconnais pas."
+    ]
+   ],
+   "cues": [
+    "Le nouveau mot de passe",
+    "Ensuite, déconnecte"
+   ]
+  },
+  {
+   "id": "c6",
+   "label": "CHAPITRE 6 · LA DOUBLE AUTHENTIFICATION",
+   "scene": "liste",
+   "titre": [
+    "La *double authentification*"
+   ],
+   "items": [
+    "Sans le deuxième code, le pirate est bloqué.",
+    "Préfère une appli d'authentification au SMS.",
+    "Garde les codes de secours hors de ta boîte mail."
+   ],
+   "cues": [
+    "Même avec ton mot de passe",
+    "Quand c'est possible",
+    "Et garde les codes"
+   ]
+  },
+  {
+   "id": "c7",
+   "label": "CHAPITRE 7 · LES PORTES DÉROBÉES",
+   "scene": "liste",
+   "titre": [
+    "Les *portes dérobées*"
+   ],
+   "items": [
+    "Règles de redirection et adresses de transfert du mail.",
+    "Adresse et numéro de récupération du compte.",
+    "Appareils et applications reliés."
+   ],
+   "cues": [
+    "Dans ta messagerie",
+    "Vérifie aussi l'adresse",
+    "Et passe en revue"
+   ]
+  },
+  {
+   "id": "c8",
+   "label": "CHAPITRE 8 · PRÉVENIR SES CONTACTS",
+   "scene": "bulles",
+   "titre": [
+    "Le *message* à envoyer"
+   ],
+   "note": "Par un autre canal",
+   "items": [
+    [
+     "toi",
+     "Mon compte a été piraté, ne clique sur rien venant de moi."
+    ]
+   ],
+   "cues": [
+    "Un message court"
+   ]
+  },
+  {
+   "id": "c9",
+   "label": "CHAPITRE 9 · SI TU AS PERDU L'ACCÈS",
+   "scene": "liste",
+   "titre": [
+    "Si tu as *perdu l'accès*"
+   ],
+   "items": [
+    "Utilise la procédure de récupération officielle.",
+    "Ouvre toi-même le site ou l'appli.",
+    "Jamais par un lien reçu."
+   ],
+   "cues": [
+    "utilise la procédure",
+    "Chaque service",
+    "Jamais depuis un lien"
+   ]
+  },
+  {
+   "id": "c10",
+   "label": "CHAPITRE 10 · LES AUTRES COMPTES",
+   "scene": "liste",
+   "titre": [
+    "Les *autres comptes*"
+   ],
+   "items": [
+    "Change le mot de passe partout où tu l'utilisais.",
+    "Surveille tes relevés, préviens ta banque si besoin.",
+    "Dépose plainte avec les preuves."
+   ],
+   "cues": [
+    "Si ton mot de passe",
+    "Surveille tes relevés",
+    "Tu peux aussi déposer"
+   ]
+  },
+  {
+   "id": "outro",
+   "label": "LA FIN",
+   "scene": "outro",
+   "titre": [
+    "Un mot de passe *unique*,",
+    "la double authentification."
+   ],
+   "items": [
+    "Un mot de passe unique par compte.",
+    "La double authentification partout.",
+    "Jamais un code à quelqu'un qui t'appelle."
+   ],
+   "cta": "La checklist gratuite est dans ma bio",
+   "guide": "mode-parano.com/guides/compte-pirate",
+   "cues": [
+    "Un mot de passe unique",
+    "La double authentification",
+    "Et jamais un code",
+    "La checklist gratuite"
+   ]
+  }
+ ]
+}

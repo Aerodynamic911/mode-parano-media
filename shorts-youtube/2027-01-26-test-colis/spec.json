@@ -1,0 +1,81 @@
+{
+ "slug": "2027-01-26-test-colis",
+ "musique": "Flow",
+ "beats": [
+  {
+   "duree": 2.5,
+   "lignes": [
+    "Ton colis",
+    "est *en attente* ?"
+   ],
+   "kicker": "SMS REÇU"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Le vrai site :",
+    "*colivia*.example"
+   ],
+   "kicker": "FICTIF : COLIVIA"
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "« 1,99 € à régler",
+    "avant ce soir :",
+    "*colivia-suivi*.example »"
+   ],
+   "kicker": "LE SMS"
+  },
+  {
+   "duree": 2.0,
+   "lignes": [
+    "*Vrai*",
+    "ou *arnaque* ?"
+   ],
+   "kicker": "TON VOTE"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "*Arnaque*."
+   ],
+   "kicker": "RÉPONSE",
+   "sous": [
+    "Ce n'est pas",
+    "le même site."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Ouvre *toi-même*",
+    "l'appli du",
+    "transporteur"
+   ],
+   "kicker": "LE RÉFLEXE"
+  },
+  {
+   "duree": 3.0,
+   "kicker": "ET TOI ?",
+   "lignes": [
+    "8 messages,",
+    "*ton score* ?"
+   ],
+   "sous": [
+    "Le test gratuit : mode-parano.com/test"
+   ]
+  },
+  {
+   "duree": 3.0,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

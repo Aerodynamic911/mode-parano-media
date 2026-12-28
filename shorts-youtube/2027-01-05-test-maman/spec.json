@@ -1,0 +1,80 @@
+{
+ "slug": "2027-01-05-test-maman",
+ "musique": "Friction",
+ "beats": [
+  {
+   "duree": 2.5,
+   "lignes": [
+    "« Coucou maman »,",
+    "*vrai* ou arnaque ?"
+   ],
+   "kicker": "SMS REÇU"
+  },
+  {
+   "duree": 5.0,
+   "lignes": [
+    "« Mon téléphone",
+    "est cassé, c'est mon",
+    "*nouveau numéro*."
+   ],
+   "kicker": "NUMÉRO INCONNU"
+  },
+  {
+   "duree": 4.0,
+   "lignes": [
+    "Tu peux faire",
+    "le *virement* ? »"
+   ],
+   "kicker": "NUMÉRO INCONNU"
+  },
+  {
+   "duree": 2.0,
+   "lignes": [
+    "*Vrai*",
+    "ou *arnaque* ?"
+   ],
+   "kicker": "TON VOTE"
+  },
+  {
+   "duree": 2.5,
+   "lignes": [
+    "*Arnaque*."
+   ],
+   "kicker": "RÉPONSE",
+   "sous": [
+    "Urgence, argent,",
+    "et pas d'appel possible."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Appelle",
+    "*l'ancien numéro*"
+   ],
+   "kicker": "LE RÉFLEXE"
+  },
+  {
+   "duree": 3.0,
+   "kicker": "ET TOI ?",
+   "lignes": [
+    "8 messages,",
+    "*ton score* ?"
+   ],
+   "sous": [
+    "Le test gratuit : mode-parano.com/test"
+   ]
+  },
+  {
+   "duree": 3.0,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "2027-01-12-test-conseiller",
+ "musique": "Eclipse",
+ "beats": [
+  {
+   "duree": 2.5,
+   "lignes": [
+    "Ta banque t'écrit :",
+    "*vrai* ou arnaque ?"
+   ],
+   "kicker": "SMS REÇU"
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "« Paiement de",
+    "890 € en cours.",
+    "Un conseiller",
+    "va t'appeler."
+   ],
+   "kicker": "FICTIF : ORVANE"
+  },
+  {
+   "duree": 4.0,
+   "lignes": [
+    "Donne-lui le *code*",
+    "reçu par SMS. »"
+   ],
+   "kicker": "FICTIF : ORVANE"
+  },
+  {
+   "duree": 2.0,
+   "lignes": [
+    "*Vrai*",
+    "ou *arnaque* ?"
+   ],
+   "kicker": "TON VOTE"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "*Arnaque*."
+   ],
+   "kicker": "RÉPONSE",
+   "sous": [
+    "Donner ce code valide",
+    "le paiement."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Raccroche, appelle",
+    "le numéro au dos",
+    "de *ta carte*"
+   ],
+   "kicker": "LE RÉFLEXE"
+  },
+  {
+   "duree": 3.0,
+   "kicker": "ET TOI ?",
+   "lignes": [
+    "8 messages,",
+    "*ton score* ?"
+   ],
+   "sous": [
+    "Le test gratuit : mode-parano.com/test"
+   ]
+  },
+  {
+   "duree": 3.0,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

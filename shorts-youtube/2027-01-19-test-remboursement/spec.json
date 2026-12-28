@@ -1,0 +1,80 @@
+{
+ "slug": "2027-01-19-test-remboursement",
+ "musique": "Apogee",
+ "beats": [
+  {
+   "duree": 2.5,
+   "lignes": [
+    "Un *remboursement*",
+    "de 142,60 € ?"
+   ],
+   "kicker": "E-MAIL REÇU"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Ta mutuelle :",
+    "*virelle*.example"
+   ],
+   "kicker": "LE VRAI SITE"
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "L'expéditeur :",
+    "remboursement@",
+    "*vire1le*.example"
+   ],
+   "kicker": "L'E-MAIL"
+  },
+  {
+   "duree": 2.0,
+   "lignes": [
+    "*Vrai*",
+    "ou *arnaque* ?"
+   ],
+   "kicker": "TON VOTE"
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "*Arnaque*."
+   ],
+   "kicker": "RÉPONSE",
+   "sous": [
+    "Un chiffre 1",
+    "à la place du « l »."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Lis l'adresse",
+    "*lettre par lettre*"
+   ],
+   "kicker": "LE RÉFLEXE"
+  },
+  {
+   "duree": 3.0,
+   "kicker": "ET TOI ?",
+   "lignes": [
+    "8 messages,",
+    "*ton score* ?"
+   ],
+   "sous": [
+    "Le test gratuit : mode-parano.com/test"
+   ]
+  },
+  {
+   "duree": 3.0,
+   "kicker": "À SUIVRE",
+   "lignes": [
+    "La *checklist gratuite*",
+    "est dans ma bio"
+   ],
+   "sous": [
+    "@mode.parano"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+[
+ {
+  "type": "vote",
+  "date": "2026-12-29",
+  "numero": "T01",
+  "slug": "sms-colis",
+  "expediteur": "06 44 •• •• 19",
+  "message": "Votre colis est en attente. Des frais de 1,99 € restent à régler : suivi-colis-relivraison.info",
+  "verdict": "ARNAQUE",
+  "titre_indices": "Les *preuves*",
+  "indices": [
+   "Un numéro en 06 pour un transporteur",
+   "Un lien pour payer quelques euros",
+   "Une adresse qui n'est pas celle du transporteur"
+  ],
+  "reflexe": "Ouvre toi-même le site ou l'appli du transporteur.",
+  "question": "Et toi, tu en as reçu combien ?",
+  "legende": "Faux SMS de colis : vrai ou arnaque ? Vote avant la réponse. #arnaque #colis #smsfrauduleux #cybersécurité"
+ },
+ {
+  "type": "reglage",
+  "date": "2026-12-30",
+  "numero": "T02",
+  "slug": "securiser-whatsapp",
+  "titre": "Sécuriser ton *WhatsApp*",
+  "recherche": "comment sécuriser son compte whatsapp",
+  "etapes": [
+   [
+    "Active le code à 6 chiffres",
+    "Paramètres, Compte, Vérification en deux étapes"
+   ],
+   [
+    "Bloque les groupes d'inconnus",
+    "Paramètres, Confidentialité, Groupes : Mes contacts"
+   ],
+   [
+    "Verrouille l'appli",
+    "Paramètres, Confidentialité : empreinte ou Face ID"
+   ]
+  ],
+  "question": "Lequel tu n'avais pas ?",
+  "legende": "Comment sécuriser son compte WhatsApp en 3 réglages. #whatsapp #réglages #piratage #cybersécurité #astuce"
+ },
+ {
+  "type": "vote",
+  "date": "2027-01-01",
+  "numero": "T03",
+  "slug": "coucou-maman",
+  "expediteur": "Numéro inconnu",
+  "message": "Coucou maman, mon téléphone est cassé, voici mon nouveau numéro. Tu peux m'envoyer 450 € ? C'est urgent.",
+  "verdict": "ARNAQUE",
+  "titre_indices": "Les *preuves*",
+  "indices": [
+   "Un numéro que tu ne connais pas",
+   "Une urgence et de l'argent",
+   "Aucun appel possible"
+  ],
+  "reflexe": "Appelle l'ancien numéro avant tout.",
+  "question": "Qui peut tomber dedans chez toi ?",
+  "legende": "« Coucou maman » : vrai ou arnaque ? Envoie-le à tes parents. #arnaque #famille #whatsapp #cybersécurité"
+ },
+ {
+  "type": "indices",
+  "date": "2027-01-03",
+  "numero": "T04",
+  "slug": "sms-carte-vitale",
+  "expediteur": "AMELI-INFO",
+  "message": "Votre carte Vitale expire sous 24 h. Mettez-la à jour : ameli-carte-renouvellement.com",
+  "pieges": [
+   [
+    "sous 24 h",
+    "L'urgence pour t'empêcher de réfléchir"
+   ],
+   [
+    "ameli-carte",
+    "Une adresse qui imite le vrai site"
+   ],
+   [
+    "Mettez-la à jour",
+    "La carte Vitale ne s'actualise jamais en ligne"
+   ]
+  ],
+  "reflexe": "Passe par ton compte ameli, jamais par le lien.",
+  "question": "Tu les avais trouvés tous les 3 ?",
+  "legende": "Faux SMS Ameli carte Vitale : trouve les pièges. #ameli #cartevitale #arnaque #smsfrauduleux"
+ },
+ {
+  "type": "reglage",
+  "date": "2027-01-04",
+  "numero": "T05",
+  "slug": "securite-compte-google",
+  "titre": "Ton compte *Google* est-il sûr ?",
+  "recherche": "réglage sécurité compte google",
+  "etapes": [
+   [
+    "Lance le contrôle de sécurité",
+    "myaccount.google.com, Sécurité"
+   ],
+   [
+    "Retire les appareils inconnus",
+    "Dans la liste des appareils connectés"
+   ],
+   [
+    "Active la validation en deux étapes",
+    "Ou mieux : une clé d'accès (passkey)"
+   ]
+  ],
+  "question": "Combien d'appareils connectés chez toi ?",
+  "legende": "Réglage Google : sécuriser son compte en 3 étapes. #google #réglagegoogle #compte #sécurité #astuce"
+ },
+ {
+  "type": "vote",
+  "date": "2027-01-06",
+  "numero": "T06",
+  "slug": "faux-conseiller",
+  "expediteur": "Appel : « Votre banque »",
+  "message": "« Des achats suspects sont en cours. Donnez-moi le code reçu par SMS pour les annuler. »",
+  "verdict": "ARNAQUE",
+  "titre_indices": "Les *preuves*",
+  "indices": [
+   "Un vrai conseiller ne demande jamais tes codes",
+   "Le numéro affiché peut être imité",
+   "Il te presse pendant l'appel"
+  ],
+  "reflexe": "Raccroche et rappelle le numéro au dos de ta carte.",
+  "question": "Tu aurais raccroché ?",
+  "legende": "Faux conseiller bancaire : vrai ou arnaque ? #arnaque #banque #fauxconseiller #cybersécurité"
+ },
+ {
+  "type": "reglage",
+  "date": "2027-01-08",
+  "numero": "T07",
+  "slug": "iphone-vole",
+  "titre": "iPhone volé : *prépare-toi* avant",
+  "recherche": "réglage iphone en cas de vol",
+  "etapes": [
+   [
+    "Un code à 6 chiffres minimum",
+    "Réglages, Face ID et code"
+   ],
+   [
+    "Active Localiser",
+    "Réglages, ton nom, Localiser"
+   ],
+   [
+    "Mises à jour automatiques",
+    "Réglages, Général, Mise à jour logicielle"
+   ]
+  ],
+  "question": "Ton code fait 4 ou 6 chiffres ?",
+  "legende": "Les réglages iPhone à faire AVANT un vol. #iphone #réglageiphone #volé #astuceiphone"
+ },
+ {
+  "type": "indices",
+  "date": "2027-01-10",
+  "numero": "T08",
+  "slug": "mail-compte-suspendu",
+  "expediteur": "securite@compte-verif.net",
+  "message": "Cher client, votre compte sera suspendu ce soir. Cliquez ici pour confirmer votre mot de passe.",
+  "pieges": [
+   [
+    "compte-verif",
+    "L'expéditeur n'a rien à voir avec le service"
+   ],
+   [
+    "Cher client",
+    "Aucun nom : envoi en masse"
+   ],
+   [
+    "mot de passe",
+    "Aucun service ne te le demande par mail"
+   ]
+  ],
+  "reflexe": "Connecte-toi toi-même, sans le lien.",
+  "question": "Tu cliques sur ce genre de mail ?",
+  "legende": "E-mail « compte suspendu » : repère le hameçonnage. #phishing #hameçonnage #email #arnaque"
+ },
+ {
+  "type": "vote",
+  "date": "2027-01-11",
+  "numero": "T09",
+  "slug": "code-sms-vrai",
+  "expediteur": "Service en ligne",
+  "message": "Votre code de vérification est 482913. Ne le communiquez à personne.",
+  "verdict": "VRAI",
+  "titre_indices": "Mais *attention*",
+  "indices": [
+   "Ce message est normal si tu viens de te connecter",
+   "Sinon, quelqu'un a peut-être ton mot de passe",
+   "Le piège : celui qui te demande ce code"
+  ],
+  "reflexe": "Ne donne jamais un code, à personne.",
+  "question": "Tu as déjà reçu un code sans rien demander ?",
+  "legende": "Code reçu par SMS : vrai ou arnaque ? La réponse surprend. #sms #code #piratage #cybersécurité"
+ },
+ {
+  "type": "reglage",
+  "date": "2027-01-13",
+  "numero": "T10",
+  "slug": "instagram-appareils",
+  "titre": "Qui est connecté à ton *Insta* ?",
+  "recherche": "comment voir qui est connecté à mon compte instagram",
+  "etapes": [
+   [
+    "Ouvre le Centre de comptes",
+    "Mot de passe et sécurité"
+   ],
+   [
+    "Où tu es connecté(e)",
+    "Déconnecte les appareils inconnus"
+   ],
+   [
+    "Active la double authentification",
+    "Avec une appli plutôt que le SMS"
+   ]
+  ],
+  "question": "Tu as trouvé un appareil inconnu ?",
+  "legende": "Comment voir qui est connecté à son compte Instagram. #instagram #réglageinstagram #piratage #astuce"
+ },
+ {
+  "type": "indices",
+  "date": "2027-01-15",
+  "numero": "T11",
+  "slug": "pv-qr-code",
+  "expediteur": "PV sous l'essuie-glace",
+  "message": "Stationnement non payé. Scannez ce QR code et réglez 35 € avant ce soir pour éviter la majoration.",
+  "pieges": [
+   [
+    "Scannez ce QR",
+    "Un QR code peut mener à un faux site"
+   ],
+   [
+    "avant ce soir",
+    "L'urgence, encore"
+   ],
+   [
+    "réglez 35 €",
+    "On te pousse à saisir ta carte"
+   ]
+  ],
+  "reflexe": "Va toi-même sur le site officiel.",
+  "question": "Tu scannes les QR codes sans regarder ?",
+  "legende": "Faux PV avec QR code (quishing) : les pièges. #qrcode #quishing #arnaque #stationnement"
+ },
+ {
+  "type": "indices",
+  "date": "2027-01-17",
+  "numero": "T12",
+  "slug": "faux-acheteur",
+  "expediteur": "Acheteur intéressé",
+  "message": "Je prends au prix ! Payez d'abord 9 € d'assurance livraison sur ce lien, je vous rembourse.",
+  "pieges": [
+   [
+    "au prix",
+    "Aucune question, aucune négociation"
+   ],
+   [
+    "Payez",
+    "Un acheteur ne te fait jamais payer"
+   ],
+   [
+    "ce lien",
+    "Il te sort de la messagerie de l'appli"
+   ]
+  ],
+  "reflexe": "Reste dans l'appli et ne paie rien.",
+  "question": "On t'a déjà fait le coup sur Vinted ?",
+  "legende": "Arnaque au faux acheteur sur Vinted et Leboncoin. #vinted #leboncoin #arnaque #revente"
+ },
+ {
+  "type": "reglage",
+  "date": "2027-01-18",
+  "numero": "T13",
+  "slug": "activite-google",
+  "titre": "Google garde *tout* ?",
+  "recherche": "comment supprimer son activité google automatiquement",
+  "etapes": [
+   [
+    "Ouvre Données et confidentialité",
+    "myaccount.google.com"
+   ],
+   [
+    "Suppression automatique",
+    "3, 18 ou 36 mois au lieu de toujours"
+   ],
+   [
+    "Coupe les annonces personnalisées",
+    "Dans le centre de préférences des annonces"
+   ]
+  ],
+  "question": "Tu gardes combien de mois ?",
+  "legende": "Réglage Google : arrêter de tout garder à vie. #google #réglagegoogle #vieprivée #historique"
+ },
+ {
+  "type": "vote",
+  "date": "2027-01-20",
+  "numero": "T14",
+  "slug": "support-technique",
+  "expediteur": "Alerte à l'écran",
+  "message": "Ordinateur bloqué ! Vos données sont en danger. Appelez immédiatement le support au 09 •• •• •• ••",
+  "verdict": "ARNAQUE",
+  "titre_indices": "Les *preuves*",
+  "indices": [
+   "Un message alarmant avec un numéro",
+   "On te demandera de prendre la main à distance",
+   "Puis de payer un faux dépannage"
+  ],
+  "reflexe": "N'appelle pas. Éteins et redémarre.",
+  "question": "Tu aurais appelé ?",
+  "legende": "Alerte virus « appelez le support » : vrai ou arnaque ? #virus #faussupport #arnaque #ordinateur"
+ },
+ {
+  "type": "reglage",
+  "date": "2027-01-22",
+  "numero": "T15",
+  "slug": "micro-applis",
+  "titre": "Quelles applis ont ton *micro* ?",
+  "recherche": "mon téléphone m'écoute comment bloquer le micro",
+  "etapes": [
+   [
+    "Sur iPhone",
+    "Réglages, Confidentialité et sécurité, Microphone"
+   ],
+   [
+    "Sur Android",
+    "Paramètres, Confidentialité, Gestionnaire d'autorisations, Micro"
+   ],
+   [
+    "Coupe l'inutile",
+    "Jeux, météo, lampe : pas besoin du micro"
+   ]
+  ],
+  "question": "Combien d'applis avaient ton micro ?",
+  "legende": "Ton téléphone t'écoute ? Vérifie quelles applis ont le micro. #micro #vieprivée #iphone #android"
+ },
+ {
+  "type": "reglage",
+  "date": "2027-01-24",
+  "numero": "T16",
+  "slug": "clique-lien",
+  "titre": "Tu as *cliqué* sur un lien louche",
+  "recherche": "j'ai cliqué sur un lien frauduleux que faire",
+  "etapes": [
+   [
+    "Ferme la page",
+    "Si tu n'as rien saisi, tu n'as en général rien donné"
+   ],
+   [
+    "Mot de passe saisi ?",
+    "Change-le partout où tu l'utilises"
+   ],
+   [
+    "Carte saisie ?",
+    "Fais opposition auprès de ta banque"
+   ]
+  ],
+  "question": "Ça t'est déjà arrivé ?",
+  "legende": "J'ai cliqué sur un lien frauduleux : que faire tout de suite. #phishing #arnaque #quefaire #cybersécurité"
+ },
+ {
+  "type": "vote",
+  "date": "2027-01-25",
+  "numero": "T17",
+  "slug": "remboursement-impots",
+  "expediteur": "IMPOTS-REMB",
+  "message": "Un remboursement de 214,80 € vous attend. Saisissez votre carte avant 48 h : impots-remboursement.net",
+  "verdict": "ARNAQUE",
+  "titre_indices": "Les *preuves*",
+  "indices": [
+   "Une somme précise pour faire vrai",
+   "On te demande ta carte",
+   "Ce n'est pas l'adresse du site des impôts"
+  ],
+  "reflexe": "Va toi-même sur ton espace impots.gouv.fr.",
+  "question": "Tu l'as déjà reçu ?",
+  "legende": "Remboursement des impôts par SMS : vrai ou arnaque ? #impôts #arnaque #smsfrauduleux #cybersécurité"
+ },
+ {
+  "type": "reglage",
+  "date": "2027-01-27",
+  "numero": "T18",
+  "slug": "compte-pirate",
+  "titre": "Compte *piraté* : l'ordre compte",
+  "recherche": "compte piraté que faire",
+  "etapes": [
+   [
+    "D'abord ta boîte mail",
+    "Nouveau mot de passe et double authentification"
+   ],
+   [
+    "Déconnecte tous les appareils",
+    "Réglages de sécurité : Où tu es connecté"
+   ],
+   [
+    "Préviens tes proches",
+    "Ne paie rien, ne réponds pas au pirate"
+   ]
+  ],
+  "question": "Tu saurais quoi faire ?",
+  "legende": "Compte piraté : les 3 gestes dans l'ordre. Garde cette vidéo. #comptepiraté #piratage #instagram #cybersécurité"
+ },
+ {
+  "type": "indices",
+  "date": "2027-01-29",
+  "numero": "T19",
+  "slug": "colis-douane",
+  "expediteur": "SERVICE-COLIS",
+  "message": "Colis bloqué en douane. TVA de 2,40 € à régler aujourd'hui sinon retour : douane-colis-fr.info",
+  "pieges": [
+   [
+    "bloqué en douane",
+    "Le prétexte classique"
+   ],
+   [
+    "aujourd'hui",
+    "L'urgence"
+   ],
+   [
+    "douane-colis",
+    "Une adresse inventée"
+   ]
+  ],
+  "reflexe": "Vérifie sur le site du transporteur.",
+  "question": "Tu attendais un colis ?",
+  "legende": "Faux SMS « colis bloqué en douane » : les pièges. #douane #colis #arnaque #sms"
+ },
+ {
+  "type": "reglage",
+  "date": "2027-01-31",
+  "numero": "T20",
+  "slug": "compte-amazon",
+  "titre": "Protéger ton compte *Amazon*",
+  "recherche": "comment sécuriser son compte amazon",
+  "etapes": [
+   [
+    "Crée une clé d'accès",
+    "Votre compte, Connexion et sécurité"
+   ],
+   [
+    "Vérification en deux étapes",
+    "Au même endroit, avec une appli de préférence"
+   ],
+   [
+    "Retire les vieilles cartes",
+    "Dans les paramètres de paiement"
+   ]
+  ],
+  "question": "Combien de cartes enregistrées ?",
+  "legende": "Comment sécuriser son compte Amazon. #amazon #réglages #paiement #sécurité"
+ },
+ {
+  "type": "reglage",
+  "date": "2027-02-01",
+  "numero": "T21",
+  "slug": "email-fuite",
+  "titre": "Ton e-mail a *fuité* ?",
+  "recherche": "mon email est dans une fuite de données",
+  "etapes": [
+   [
+    "Vérifie gratuitement",
+    "haveibeenpwned.com"
+   ],
+   [
+    "Change le mot de passe",
+    "Puis partout où tu l'as réutilisé"
+   ],
+   [
+    "Active la double authentification",
+    "En commençant par ta messagerie"
+   ]
+  ],
+  "question": "Ton adresse est dans combien de fuites ?",
+  "legende": "E-mail dans une fuite de données : vérifier et agir. #fuitededonnées #email #motdepasse #cybersécurité"
+ }
+]

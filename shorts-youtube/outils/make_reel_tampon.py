@@ -189,7 +189,7 @@ def main(sortie, spec_path=None):
     mix = "[m]"
     for i, t in enumerate(impacts):
         fc += f";[{2 + i}:a]afade=t=out:st=0.08:d=0.4,volume=2.2,adelay={int(t * 1000)}|{int(t * 1000)}[s{i}]"; mix += f"[s{i}]"
-    fc += f";{mix}amix=inputs={1 + len(impacts)}:normalize=0,alimiter=limit=0.95[a]"
+    fc += f";{mix}amix=inputs={1 + len(impacts)}:normalize=0,alimiter=limit=0.95,volume=-6dB[a]"
     out = sortie / "reel.mp4"; tmp = sortie / "reel.tmp.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error"] + ins + ["-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-t", f"{total:.3f}",
            "-vf", "setsar=1,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",

@@ -5,7 +5,7 @@ Usage : python3 ajoute_musique.py <video-entree.mp4> <video-sortie.mp4> [Titre|a
   Titre : Liftoff, Overload, Eclipse, Friction, Apogee ou Flow (défaut : auto = choix stable selon le nom du fichier d'entrée).
 Pour une vidéo neuve fabriquée par make_short.py, ne pas utiliser cet outil : la musique est déjà intégrée (clé « musique » du spec.json).
 
-Ce que fait l'outil : remplace la piste son (même passage et même niveau que make_short.py : -18 LUFS, fondu d'entrée 0,3 s,
+Ce que fait l'outil : remplace la piste son (même passage et même niveau que make_short.py : ~ -24 LUFS, fondu d'entrée 0,3 s,
 fondu de sortie 1,3 s), dessine le crédit en bas de l'image (même place que make_short.py, au-dessus de « @mode.parano »),
 ré-encode l'image en H.264. La vidéo ne doit pas dépasser 27 s.
 """
@@ -42,7 +42,7 @@ def main(entree, sortie, titre="auto"):
         calque = calque.resize((w, h), Image.LANCZOS)
     tmp_png = pathlib.Path(tempfile.mkdtemp()) / "credit.png"; calque.save(tmp_png)
     tmp = sortie.with_suffix(".tmp.mp4")
-    af = f"afade=t=in:st=0:d={ms.FONDU_ENTREE},afade=t=out:st={duree - ms.FONDU_SORTIE:.2f}:d={ms.FONDU_SORTIE}"
+    af = f"afade=t=in:st=0:d={ms.FONDU_ENTREE},afade=t=out:st={duree - ms.FONDU_SORTIE:.2f}:d={ms.FONDU_SORTIE},volume={ms.VOLUME}"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(entree), "-i", str(ms.MUSIQUE_DIR / info["fichier"]), "-i", str(tmp_png),
            "-filter_complex", f"[0:v][2:v]overlay=0:0,format=yuv420p[v];[1:a]{af}[a]", "-map", "[v]", "-map", "[a]",
            "-t", f"{duree:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",

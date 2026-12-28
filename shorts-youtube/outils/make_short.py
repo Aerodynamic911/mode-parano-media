@@ -30,6 +30,8 @@ import dossier_theme as DT
 MUSIQUE_DIR = pathlib.Path(__file__).resolve().parent.parent.parent / "musique"
 FONDU_ENTREE, FONDU_SORTIE = 0.3, 1.3
 
+VOLUME = "-6dB"  # Julien, 28/12/2026 : Reels trop forts, musique baissée de 6 dB (~ -24 LUFS)
+
 def morceaux():
     return json.loads((MUSIQUE_DIR / "morceaux.json").read_text(encoding="utf-8"))
 
@@ -158,7 +160,7 @@ def main(dossier, sortie="short.mp4"):
         info = morceaux()[morceau]
         if total > info["duree_s"] - 0.5: sys.exit(f"Vidéo de {total:.1f} s : passage de {morceau} trop court ({info['duree_s']} s)")
         audio_in = ["-i", str(MUSIQUE_DIR / info["fichier"])]
-        af = f"afade=t=in:st=0:d={FONDU_ENTREE},afade=t=out:st={total - FONDU_SORTIE:.2f}:d={FONDU_SORTIE}"
+        af = f"afade=t=in:st=0:d={FONDU_ENTREE},afade=t=out:st={total - FONDU_SORTIE:.2f}:d={FONDU_SORTIE},volume={VOLUME}"
     else:                                            # sans musique : piste silencieuse
         audio_in = ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]; af = "anull"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"] + audio_in + [

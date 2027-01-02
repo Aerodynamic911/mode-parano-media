@@ -1,0 +1,12 @@
+{
+  "dossier_no": "102",
+  "slides": [
+    {"type": "cover", "kicker": "L'OUTIL DU MOIS", "titre": ["Le faux bouton", "*Télécharger*"], "sous": "C'est parfois une publicité. uBlock Origin bloque les pubs par défaut.", "tampon": "DÉJOUÉ"},
+    {"type": "piece", "kicker": "C'EST QUOI ?", "titre": ["Un *bloqueur* dans ton navigateur"], "corps": ["uBlock Origin est une extension gratuite.", "Son code est public (open source)."], "items": ["Auteur : Raymond Hill", "D'après le projet : aucun don demandé"]},
+    {"type": "piece", "kicker": "COMMENT L'INSTALLER ?", "titre": ["Sur *Firefox*"], "corps": ["Ordinateur ou Android."], "items": ["Ouvre addons.mozilla.org", "Cherche uBlock Origin (Raymond Hill)", "Ajoute l'extension à Firefox", "Garde un seul bloqueur actif"]},
+    {"type": "piece", "kicker": "CE QUE ÇA PROTÈGE", "titre": ["Bloqués *par défaut*"], "corps": ["D'après la page officielle du projet :"], "items": ["Publicités et fenêtres pop-up", "Pisteurs", "Sites malveillants connus des listes", "Mineurs de cryptomonnaie"]},
+    {"type": "piece", "kicker": "POUR DÉMARRER", "titre": ["Rien à *régler*"], "corps": ["Les listes de filtres sont actives dès le départ."], "items": ["Une page s'affiche mal ? Coupe-le sur ce site", "D'après sa politique : aucune donnée collectée"]},
+    {"type": "limites", "titre": ["Les *limites*"], "items": ["Il agit seulement dans le navigateur où il est installé", "Sur Chrome : la version complète n'est plus proposée, il reste uBlock Origin Lite", "Une page peut mal s'afficher", "Il ne remplace pas ta prudence"]},
+    {"type": "cta", "titre": ["Commente", "*BLOQUEUR*"], "sous": "et je t'envoie le lien en DM. Enregistre ce post."}
+  ]
+}

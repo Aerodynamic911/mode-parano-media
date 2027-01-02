@@ -1,0 +1,74 @@
+{
+ "lang": "en",
+ "dossier_no": "031",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TOOL OF THE MONTH",
+   "titre": [
+    "That “Download”",
+    "button is an *ad*."
+   ],
+   "sous": "How to install a blocker safely.",
+   "tampon": "5 MINUTES"
+  },
+  {
+   "type": "piece",
+   "kicker": "WHY",
+   "titre": [
+    "Ads can lead to *copies*"
+   ],
+   "corps": [
+    "The FBI has warned about search ads leading to copies of real sites, sometimes with malicious software."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 1",
+   "titre": [
+    "Pick the *right version*"
+   ],
+   "corps": [
+    "Firefox: uBlock Origin. Chrome: uBlock Origin Lite. Edge and Opera also have official pages."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 2",
+   "titre": [
+    "Use the *official* page"
+   ],
+   "corps": [
+    "Follow the store links from the official project page. Check the exact name before adding."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 3",
+   "titre": [
+    "Keep *only one*"
+   ],
+   "corps": [
+    "The project advises against running several blockers at once."
+   ]
+  },
+  {
+   "type": "limites",
+   "titre": [
+    "The *limits*"
+   ],
+   "items": [
+    "A blocker does not catch everything.",
+    "It doesn't replace updates and caution.",
+    "If a trusted site breaks, turn it off for that site only."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *BLOCKER*"
+   ],
+   "sous": "and I'll DM you the install guide."
+  }
+ ]
+}

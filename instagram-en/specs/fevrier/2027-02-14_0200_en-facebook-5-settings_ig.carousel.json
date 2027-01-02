@@ -1,0 +1,73 @@
+{
+ "lang": "en",
+ "dossier_no": "028",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "5 SETTINGS, 4 MINUTES",
+   "titre": [
+    "What strangers see",
+    "on your *Facebook*."
+   ],
+   "sous": "And how to lock your account.",
+   "tampon": "TONIGHT"
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 1",
+   "titre": [
+    "Run the *Privacy Checkup*"
+   ],
+   "corps": [
+    "Search “Privacy Checkup” in settings: who sees your posts, who can find you, how secure you are."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 2",
+   "titre": [
+    "Turn on *two-factor*"
+   ],
+   "corps": [
+    "Accounts Center, Password and security. An authenticator app rather than SMS if you can."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 3",
+   "titre": [
+    "Turn on *login alerts*"
+   ],
+   "corps": [
+    "Then check “Where you're logged in” and log out of devices you don't recognize."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 4",
+   "titre": [
+    "Posts: *Friends* only"
+   ],
+   "corps": [
+    "Set the default audience to Friends and limit the audience of your old posts."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 5",
+   "titre": [
+    "Remove *old apps*"
+   ],
+   "corps": [
+    "Apps and websites: remove apps and games that still have access to your account."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *FACEBOOK*"
+   ],
+   "sous": "and I'll DM you the Facebook settings guide."
+  }
+ ]
+}

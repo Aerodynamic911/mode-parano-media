@@ -1,0 +1,73 @@
+{
+ "lang": "en",
+ "dossier_no": "025",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "5 SETTINGS, 5 MINUTES",
+   "titre": [
+    "If your iPhone is",
+    "*stolen* tonight?"
+   ],
+   "sous": "Five settings to check before that happens.",
+   "tampon": "TONIGHT"
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 1",
+   "titre": [
+    "Turn on *auto updates*"
+   ],
+   "corps": [
+    "Settings, General, Software Update, Automatic Updates."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 2",
+   "titre": [
+    "A *stronger* passcode"
+   ],
+   "corps": [
+    "Settings, Face ID & Passcode: at least six digits, or letters and numbers. Turn on Face ID."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 3",
+   "titre": [
+    "Turn on *Find My*"
+   ],
+   "corps": [
+    "Tap your name in Settings, check two-factor authentication, then turn on Find My iPhone."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 4",
+   "titre": [
+    "Limit *location* and tracking"
+   ],
+   "corps": [
+    "Privacy & Security: choose “While Using the App”, and refuse requests to track you."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 5",
+   "titre": [
+    "Run *Safety Check*"
+   ],
+   "corps": [
+    "In Privacy & Security: see who you share your location and data with, and reset it."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *IPHONE*"
+   ],
+   "sous": "and I'll DM you the iPhone settings guide."
+  }
+ ]
+}

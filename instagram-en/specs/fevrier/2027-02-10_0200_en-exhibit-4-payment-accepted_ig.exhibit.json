@@ -1,0 +1,67 @@
+{
+ "lang": "en",
+ "dossier_no": "026",
+ "episode": 4,
+ "kicker": "FAKE PAYMENT TEXT",
+ "titre": [
+  "You bought *nothing*.",
+  "So what is this?"
+ ],
+ "doc": {
+  "type": "sms",
+  "entete": [
+   [
+    "From",
+    "+1 555 0142"
+   ]
+  ],
+  "lignes": [
+   {
+    "t": "Payment accepted for your order.",
+    "indice": 1
+   },
+   {
+    "t": "Not you? Cancel it now:",
+    "indice": 2
+   },
+   {
+    "t": "cancel-payment.example/stop",
+    "indice": 3
+   }
+  ]
+ },
+ "indices": [
+  {
+   "n": 1,
+   "titre": "A purchase you never made",
+   "texte": "No shop name. The text alone proves nothing: only your statements can tell."
+  },
+  {
+   "n": 2,
+   "titre": "A rush to cancel",
+   "texte": "The hurry to stop the payment is exactly what the scammer is counting on."
+  },
+  {
+   "n": 3,
+   "titre": "A link in the text",
+   "texte": "It leads to a page asking for your bank details or passwords."
+  }
+ ],
+ "reflexe": {
+  "titre": [
+   "The *reflex*"
+  ],
+  "etapes": [
+   "Don't click.",
+   "Open your banking app yourself.",
+   "In doubt, call the number on your card."
+  ],
+  "tampon": "BUSTED"
+ },
+ "cta": {
+  "titre": [
+   "Comment *PAYMENT*"
+  ],
+  "sous": "and I'll DM you the guide."
+ }
+}

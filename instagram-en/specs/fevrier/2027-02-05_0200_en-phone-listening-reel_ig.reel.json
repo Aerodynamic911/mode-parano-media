@@ -1,0 +1,66 @@
+{
+ "lang": "en",
+ "slug": "en-phone-listening",
+ "dossier_no": "024",
+ "musique": "Friction",
+ "beats": [
+  {
+   "duree": 3.2,
+   "kicker": "YOU TALKED, THEN AN AD",
+   "lignes": [
+    "Is your phone",
+    "*listening*?"
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "WHAT'S KNOWN",
+   "lignes": [
+    "No study *proves* it",
+    "listens for ads"
+   ],
+   "sous": [
+    "Your searches and location",
+    "can already explain a lot."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "ON IPHONE",
+   "lignes": [
+    "Settings, *Privacy*,",
+    "then Microphone"
+   ],
+   "sous": [
+    "Switch off apps that",
+    "don't need it."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "ON ANDROID",
+   "lignes": [
+    "*Permission manager*,",
+    "then Microphone"
+   ],
+   "sous": [
+    "Under Security & privacy,",
+    "then Privacy."
+   ]
+  },
+  {
+   "duree": 4.6,
+   "kicker": "NEXT STEP",
+   "lignes": [
+    "Comment *MIC*",
+    "for the full guide"
+   ],
+   "sous": [
+    "The free checklist",
+    "is in my bio."
+   ],
+   "sceau": true,
+   "taille": 92
+  }
+ ]
+}

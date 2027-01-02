@@ -1,0 +1,73 @@
+{
+ "lang": "en",
+ "dossier_no": "023",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "5 SETTINGS, 5 MINUTES",
+   "titre": [
+    "Your router is the",
+    "*front door*."
+   ],
+   "sous": "Phones, cameras, TVs: they all go through it.",
+   "tampon": "TONIGHT"
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 1",
+   "titre": [
+    "Change the *admin password*"
+   ],
+   "corps": [
+    "If it is still the default one, replace it: it gives access to every setting."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 2",
+   "titre": [
+    "*WPA3* and a long password"
+   ],
+   "corps": [
+    "Choose WPA3 if your devices support it, otherwise WPA2. Use a passphrase of at least 14 characters."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 3",
+   "titre": [
+    "Turn off *WPS*"
+   ],
+   "corps": [
+    "It is handy, but it is a known way to guess the password."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 4",
+   "titre": [
+    "Create a *guest* network"
+   ],
+   "corps": [
+    "For visitors and, if possible, smart devices. If one gets hacked, it can't reach your computers."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 5",
+   "titre": [
+    "*Update* and close access"
+   ],
+   "corps": [
+    "Turn on automatic updates. Turn off remote access and delete port forwarding you don't use."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *ROUTER*"
+   ],
+   "sous": "and I'll DM you the router settings guide."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "lang": "en",
+ "dossier_no": "033",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "5 SETTINGS, 5 MINUTES",
+   "titre": [
+    "Who can *reuse*",
+    "your TikToks?"
+   ],
+   "sous": "Check these five settings.",
+   "tampon": "TONIGHT"
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 1",
+   "titre": [
+    "*Private* or public"
+   ],
+   "corps": [
+    "In your privacy settings. A private account lets you decide who sees your videos."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 2",
+   "titre": [
+    "Lock your *messages*"
+   ],
+   "corps": [
+    "Manage direct messages: you can choose not to receive message requests."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 3",
+   "titre": [
+    "Comments, *Duet*, Stitch"
+   ],
+   "corps": [
+    "Choose who can comment on your videos and who can reuse a clip of them."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 4",
+   "titre": [
+    "Block *downloads*"
+   ],
+   "corps": [
+    "Manage video downloads: stop others from saving your videos. It doesn't stop screenshots."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 5",
+   "titre": [
+    "Show *less* about you"
+   ],
+   "corps": [
+    "Check Suggested accounts, Activity Status, location and view history."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *TIKTOK*"
+   ],
+   "sous": "and I'll DM you the TikTok settings guide."
+  }
+ ]
+}

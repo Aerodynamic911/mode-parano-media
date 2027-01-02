@@ -1,0 +1,50 @@
+{
+ "slug": "2027-02-19-faux-bouton-telecharger",
+ "dossier_no": "014",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "PUB PIÉGÉE",
+   "lignes": [
+    "Tu cliques sur",
+    "*Télécharger*…",
+    "C'était une pub."
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 1,
+   "lignes": [
+    "Tape *toi-même*",
+    "l'adresse de l'éditeur"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 2,
+   "lignes": [
+    "Installe un *bloqueur*",
+    "depuis sa page officielle"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 3,
+   "lignes": [
+    "Firefox : uBlock Origin",
+    "Chrome : version *Lite*"
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu t'es déjà",
+    "fait *piéger* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

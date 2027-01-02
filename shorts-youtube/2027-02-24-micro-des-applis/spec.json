@@ -1,0 +1,50 @@
+{
+ "slug": "2027-02-24-micro-des-applis",
+ "dossier_no": "016",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "30 SECONDES",
+   "lignes": [
+    "Tu en parles,",
+    "la pub *arrive*.",
+    "Vérifie ton micro."
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 1,
+   "lignes": [
+    "Ouvre la liste des",
+    "accès au *micro*"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 2,
+   "lignes": [
+    "Retire les applis",
+    "*inutiles*"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 3,
+   "lignes": [
+    "Surveille le *voyant*",
+    "du micro"
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Quelle appli",
+    "t'a *surpris* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

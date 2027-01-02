@@ -1,0 +1,50 @@
+{
+ "slug": "2027-02-05-box-reglages-usine",
+ "dossier_no": "008",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "TA BOX",
+   "lignes": [
+    "Tu l'as branchée,",
+    "puis *oubliée*.",
+    "Ta box est réglée ?"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 1,
+   "lignes": [
+    "Change le mot de passe",
+    "*d'administration*"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 2,
+   "lignes": [
+    "Désactive",
+    "le *WPS*"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 3,
+   "lignes": [
+    "Crée un Wi-Fi",
+    "*invité*"
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Ta box, tu l'as",
+    "déjà *réglée* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

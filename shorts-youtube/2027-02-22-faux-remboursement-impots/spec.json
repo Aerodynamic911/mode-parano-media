@@ -1,0 +1,50 @@
+{
+ "slug": "2027-02-22-faux-remboursement-impots",
+ "dossier_no": "015",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "FAUX IMPÔTS",
+   "lignes": [
+    "« 248 € à",
+    "*récupérer*.",
+    "Cliquez ici. »"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 1,
+   "lignes": [
+    "Ne clique pas",
+    "sur le *lien*"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 2,
+   "lignes": [
+    "Va toi-même sur",
+    "*impots.gouv.fr*"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 3,
+   "lignes": [
+    "Carte donnée ?",
+    "Appelle ta *banque*"
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu aurais",
+    "*cliqué* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "2027-02-12-fausse-boutique-cadeaux",
+ "dossier_no": "011",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "ACHAT EN LIGNE",
+   "lignes": [
+    "Le cadeau à",
+    "*moitié prix*",
+    "n'arrive jamais."
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 1,
+   "lignes": [
+    "Cherche le nom du site",
+    "avec le mot *arnaque*"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 2,
+   "lignes": [
+    "Lis les *mentions*",
+    "*légales* et l'adresse"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 3,
+   "lignes": [
+    "Donne un *alias*,",
+    "pas ta vraie adresse"
+   ],
+   "sous": [
+    "Moi, j'utilise Proton Pass pour ça"
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu t'es déjà",
+    "fait *avoir* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio",
+    "Partenariat avec Proton"
+   ]
+  }
+ ]
+}

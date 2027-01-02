@@ -1,0 +1,50 @@
+{
+ "slug": "2027-02-08-arnaque-aux-sentiments",
+ "dossier_no": "009",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "ARNAQUE",
+   "lignes": [
+    "Trois semaines",
+    "de mots doux.",
+    "Puis : *« envoie »*."
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 1,
+   "lignes": [
+    "Jamais d'argent à",
+    "un *inconnu* en ligne"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 2,
+   "lignes": [
+    "Cherche sa *photo*",
+    "sur internet"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 3,
+   "lignes": [
+    "Parles-en",
+    "à un *proche*"
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Quel signe t'aurait",
+    "*alerté* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

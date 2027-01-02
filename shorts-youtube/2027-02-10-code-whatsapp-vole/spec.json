@@ -1,0 +1,50 @@
+{
+ "slug": "2027-02-10-code-whatsapp-vole",
+ "dossier_no": "010",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "WHATSAPP",
+   "lignes": [
+    "Un ami t'écrit :",
+    "« Envoie-moi",
+    "le *code* reçu »"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 1,
+   "lignes": [
+    "Ne donne *jamais*",
+    "le code reçu par SMS"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 2,
+   "lignes": [
+    "*Appelle* ton ami",
+    "pour le prévenir"
+   ]
+  },
+  {
+   "duree": 3.4,
+   "num": 3,
+   "lignes": [
+    "Active la vérification",
+    "en *deux étapes*"
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "On te l'a",
+    "déjà *demandé* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

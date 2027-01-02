@@ -1,0 +1,19 @@
+{
+ "date": "2027-02-19",
+ "timezone": "Europe/Paris 18:15",
+ "titre": "Le faux bouton « Télécharger » : ne tombe pas dedans #Shorts",
+ "description": "Une publicité peut imiter un bouton de téléchargement. Tape toi-même l'adresse de l'éditeur et ajoute un bloqueur depuis sa page officielle : uBlock Origin sur Firefox, uBlock Origin Lite sur Chrome. Il ne bloque pas tout.\n\nAbonne-toi pour d'autres astuces : je décrypte les outils, tu récupères le contrôle.\n\nLa checklist gratuite est dans ma bio : https://mode-parano.com/bio/\nLe guide complet : https://mode-parano.com/guides/bloqueur-de-publicite-ublock-origin/\nMusique : Solauw Sound – Flow\n▶ Les dossiers complets : https://www.youtube.com/playlist?list=PLXjkpiAZp0KY\n📚 Réglages à faire ce soir : https://www.youtube.com/playlist?list=PLKCDiXd04ajY\n\n#cybersécurité #publicité #vieprivée #Shorts",
+ "tags": [
+  "publicité",
+  "uBlock Origin",
+  "logiciel malveillant",
+  "vie privée"
+ ],
+ "category": "27",
+ "sources": [
+  "https://www.ic3.gov/PSA/2022/PSA221221",
+  "https://github.com/gorhill/uBlock/blob/master/README.md",
+  "https://github.com/uBlockOrigin/uBOL-home"
+ ],
+ "produit_proton": "aucun"
+}

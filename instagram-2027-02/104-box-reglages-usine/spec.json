@@ -1,0 +1,75 @@
+{
+ "dossier_no": "104",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "RÉGLAGES DU SOIR",
+   "titre": [
+    "Ta box a encore",
+    "les réglages *d'usine* ?"
+   ],
+   "sous": "4 réglages à vérifier en quelques minutes.",
+   "tampon": "DÉJOUÉ"
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉGLAGE 1",
+   "titre": [
+    "Le mot de passe *admin*"
+   ],
+   "corps": [
+    "C'est lui qui ouvre tous les réglages de la box."
+   ],
+   "items": [
+    "Ouvre l'interface ou l'appli de ta box",
+    "Remplace le mot de passe d'origine"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉGLAGE 2",
+   "titre": [
+    "Le *Wi-Fi*"
+   ],
+   "corps": [
+    "Choisis WPA3 si ta box et tes appareils le gèrent, sinon WPA2."
+   ],
+   "items": [
+    "Une phrase de passe d'au moins 14 caractères",
+    "Pas ton adresse ni ton nom"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉGLAGE 3",
+   "titre": [
+    "Coupe le *WPS*"
+   ],
+   "corps": [
+    "C'est la connexion par bouton ou par code à 8 chiffres.",
+    "Pratique, mais c'est une porte d'entrée connue."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉGLAGE 4",
+   "titre": [
+    "Ouvre un réseau *invité*"
+   ],
+   "corps": [
+    "Pour tes visiteurs et, si possible, tes objets connectés."
+   ],
+   "items": [
+    "Active aussi les mises à jour automatiques"
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Commente",
+    "*ROUTEUR*"
+   ],
+   "sous": "et je t'envoie le guide en DM. Enregistre ce post."
+  }
+ ]
+}

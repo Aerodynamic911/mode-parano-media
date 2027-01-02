@@ -1,0 +1,80 @@
+{
+ "dossier_no": "106",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AVANT DE PAYER",
+   "titre": [
+    "Le cadeau à *moitié prix*",
+    "qui n'arrive jamais."
+   ],
+   "sous": "3 réflexes faciles avant d'acheter.",
+   "tampon": "DÉJOUÉ"
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉFLEXE 1",
+   "titre": [
+    "Lis l'*adresse*"
+   ],
+   "corps": [
+    "Un faux site imite souvent un vrai nom."
+   ],
+   "items": [
+    "Tape toi-même l'adresse de la marque",
+    "Cherche les mentions légales",
+    "Prix très bas : méfiance"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉFLEXE 2",
+   "titre": [
+    "Protège ton *e-mail*"
+   ],
+   "corps": [
+    "Utilise un alias : une adresse à part, que tu peux couper."
+   ],
+   "items": [
+    "Un mot de passe différent pour chaque boutique"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉFLEXE 3",
+   "titre": [
+    "Protège ton *paiement*"
+   ],
+   "corps": [
+    "Regarde ce que ta banque propose."
+   ],
+   "items": [
+    "Carte virtuelle à usage unique, si elle existe",
+    "Notifications de paiement activées",
+    "Jamais de virement à un inconnu"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SI TU AS PAYÉ",
+   "titre": [
+    "Rien n'*arrive* ?"
+   ],
+   "corps": [
+    "Garde la commande et les messages."
+   ],
+   "items": [
+    "Contacte ta banque",
+    "Signale sur la plateforme THESEE"
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Commente",
+    "*BOUTIQUE*"
+   ],
+   "sous": "et je t'envoie les réflexes en DM. Enregistre ce post."
+  }
+ ]
+}

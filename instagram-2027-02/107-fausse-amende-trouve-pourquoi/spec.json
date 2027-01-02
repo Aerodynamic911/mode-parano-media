@@ -1,0 +1,81 @@
+{
+ "dossier_no": "107",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PIÈCE À CONVICTION",
+   "titre": [
+    "Cette amende est",
+    "*fausse*."
+   ],
+   "sous": "Trouve pourquoi.",
+   "tampon": "SUSPECT"
+  },
+  {
+   "type": "piece",
+   "kicker": "LE SMS (FICTIF)",
+   "titre": [
+    "« Dernier *rappel* »"
+   ],
+   "corps": [
+    "« Amende impayée : 35 €. Réglez sous 24 h avant majoration : antai-paiement.exemple »"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "INDICE 1",
+   "titre": [
+    "C'est un *SMS*"
+   ],
+   "corps": [
+    "L'ANTAI n'envoie jamais de SMS."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "INDICE 2",
+   "titre": [
+    "Ça *presse*"
+   ],
+   "corps": [
+    "Majoration, délai de 24 h, lien pour payer."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "INDICE 3",
+   "titre": [
+    "L'*adresse*"
+   ],
+   "corps": [
+    "Seule la fin compte.",
+    "Les sites officiels : antai.gouv.fr, amendes.gouv.fr, stationnement.gouv.fr."
+   ],
+   "items": [
+    "Un montant exact ne prouve rien"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "LE RÉFLEXE",
+   "titre": [
+    "Ne clique *pas*"
+   ],
+   "corps": [
+    "Tape toi-même l'adresse officielle."
+   ],
+   "items": [
+    "Transfère le SMS au 33700",
+    "Carte donnée : appelle ta banque et fais opposition"
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Commente",
+    "*AMENDE*"
+   ],
+   "sous": "et je t'envoie le guide en DM. Envoie ce post à quelqu'un qui conduit."
+  }
+ ]
+}

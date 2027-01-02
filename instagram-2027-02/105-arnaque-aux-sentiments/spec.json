@@ -1,0 +1,82 @@
+{
+ "dossier_no": "105",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PIÈCE À CONVICTION",
+   "titre": [
+    "Trois semaines de messages,",
+    "puis il demande de *l'argent*."
+   ],
+   "sous": "Trouve ce qui cloche.",
+   "tampon": "SUSPECT"
+  },
+  {
+   "type": "piece",
+   "kicker": "LE MESSAGE (FICTIF)",
+   "titre": [
+    "« Je n'ai que *toi* »"
+   ],
+   "corps": [
+    "« Ma carte est bloquée à l'étranger. Tu peux m'avancer 300 € ? Je te rends tout dès mon retour. N'en parle à personne. »"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "INDICE 1",
+   "titre": [
+    "L'argent arrive *vite*"
+   ],
+   "corps": [
+    "Une relation en ligne, puis très vite un problème urgent : argent, santé, voyage bloqué."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "INDICE 2",
+   "titre": [
+    "Jamais de *rencontre*"
+   ],
+   "corps": [
+    "Il y a toujours une excuse pour ne pas se voir."
+   ],
+   "items": [
+    "Fais une recherche inversée avec sa photo"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "LE RÉFLEXE",
+   "titre": [
+    "N'envoie *rien*"
+   ],
+   "corps": [
+    "Ni argent, ni papiers, ni photos intimes.",
+    "Parles-en à un proche."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SI C'EST TROP TARD",
+   "titre": [
+    "Agis *maintenant*"
+   ],
+   "corps": [
+    "En cas de menace, ne paie pas."
+   ],
+   "items": [
+    "Appelle ta banque",
+    "Garde les preuves et signale sur la plateforme THESEE",
+    "Aide aux victimes : 116 006"
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Commente",
+    "*COEUR*"
+   ],
+   "sous": "et je t'envoie les réflexes en DM. Envoie ce post à quelqu'un qui en a besoin."
+  }
+ ]
+}

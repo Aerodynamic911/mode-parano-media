@@ -1,0 +1,62 @@
+{
+ "lang": "en",
+ "slug": "en-fake-store",
+ "dossier_no": "029",
+ "musique": "Overload",
+ "beats": [
+  {
+   "duree": 3.2,
+   "kicker": "BEFORE YOU PAY",
+   "lignes": [
+    "Half price on a",
+    "site *you don't know*?"
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "CHECK 1",
+   "lignes": [
+    "Search its name",
+    "plus the word *scam*"
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "CHECK 2",
+   "lignes": [
+    "No *company name*",
+    "or address?"
+   ],
+   "sous": [
+    "Walk away. Read the web",
+    "address letter by letter."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "CHECK 3",
+   "lignes": [
+    "Pay by *credit card*",
+    "when you can"
+   ],
+   "sous": [
+    "You can dispute the charge.",
+    "Don't save your card."
+   ]
+  },
+  {
+   "duree": 4.6,
+   "kicker": "NEXT STEP",
+   "lignes": [
+    "Comment *STORE*",
+    "for the full guide"
+   ],
+   "sous": [
+    "The free checklist",
+    "is in my bio."
+   ],
+   "sceau": true,
+   "taille": 92
+  }
+ ]
+}

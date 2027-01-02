@@ -1,0 +1,75 @@
+{
+ "lang": "en",
+ "dossier_no": "034",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "HONEST COMPARISON",
+   "titre": [
+    "Gmail or",
+    "*Proton Mail*?"
+   ],
+   "sous": "Point by point, limits included.",
+   "tampon": "COMPARED"
+  },
+  {
+   "type": "piece",
+   "kicker": "FREE SPACE",
+   "titre": [
+    "Gmail has *more*"
+   ],
+   "corps": [
+    "Up to 15 GB shared with Drive and Photos, against 1 GB for mail on Proton's free plan."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "ADS",
+   "titre": [
+    "Proton shows *none*"
+   ],
+   "corps": [
+    "Gmail's free inbox has ads. Google says it does not read your messages to choose them."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "ACCESS",
+   "titre": [
+    "Who holds the *key*?"
+   ],
+   "corps": [
+    "Google keeps technical access to your inbox. Proton says it cannot read your messages."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "MY ADVICE",
+   "titre": [
+    "Start *free*"
+   ],
+   "corps": [
+    "Use a Proton address for sensitive accounts first, and keep Gmail while you decide."
+   ]
+  },
+  {
+   "type": "limites",
+   "titre": [
+    "The *limits*"
+   ],
+   "items": [
+    "The free plan is small: 1 GB.",
+    "End-to-end encryption only between Proton users or with a password.",
+    "Lose password and recovery code: you may lose the inbox."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *MAIL*"
+   ],
+   "sous": "and I'll DM you the full comparison.",
+   "mention": "Partnership"
+  }
+ ]
+}

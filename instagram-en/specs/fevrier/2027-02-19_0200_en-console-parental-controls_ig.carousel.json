@@ -1,0 +1,73 @@
+{
+ "lang": "en",
+ "dossier_no": "030",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PARENTS, 15 MINUTES",
+   "titre": [
+    "Your kid's console",
+    "is *wide open*."
+   ],
+   "sous": "PlayStation, Switch, Xbox: five settings.",
+   "tampon": "TONIGHT"
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 1",
+   "titre": [
+    "Create a *child account*"
+   ],
+   "corps": [
+    "Linked to yours, with the maker's app: PlayStation Family, Nintendo Switch Parental Controls or Xbox Family Settings."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 2",
+   "titre": [
+    "Control *spending*"
+   ],
+   "corps": [
+    "PlayStation: monthly limit (some countries). Xbox: Ask to Buy. Nintendo: purchase limits in your Nintendo Account."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 3",
+   "titre": [
+    "Limit *messages*"
+   ],
+   "corps": [
+    "Restrict who can chat or send friend requests, in each maker's settings."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 4",
+   "titre": [
+    "Set a *play time* limit"
+   ],
+   "corps": [
+    "A daily limit or schedule. Depending on the console, it warns, suspends or logs out."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 5",
+   "titre": [
+    "Choose the *age level*"
+   ],
+   "corps": [
+    "On PlayStation and Nintendo, pick a game age level. On Xbox, look for the age filter in the app."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *CONSOLE*"
+   ],
+   "sous": "and I'll DM you the console settings guide."
+  }
+ ]
+}

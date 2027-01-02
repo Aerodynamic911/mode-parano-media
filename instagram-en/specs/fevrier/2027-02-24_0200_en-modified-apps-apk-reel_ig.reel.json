@@ -1,0 +1,66 @@
+{
+ "lang": "en",
+ "slug": "en-modified-apps",
+ "dossier_no": "032",
+ "musique": "Liftoff",
+ "beats": [
+  {
+   "duree": 3.2,
+   "kicker": "FREE PREMIUM?",
+   "lignes": [
+    "That modded app",
+    "has been *changed*."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "THE RISK",
+   "lignes": [
+    "You don't know",
+    "*who* edited it"
+   ],
+   "sous": [
+    "No reliable updates,",
+    "possible malware."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "DO THIS",
+   "lignes": [
+    "Get it from the",
+    "*official* store"
+   ],
+   "sous": [
+    "Or the publisher's",
+    "own website."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "CHECK",
+   "lignes": [
+    "Keep *Play Protect*",
+    "turned on"
+   ],
+   "sous": [
+    "Play Store, your profile icon,",
+    "then Play Protect."
+   ]
+  },
+  {
+   "duree": 4.6,
+   "kicker": "NEXT STEP",
+   "lignes": [
+    "Comment *APK*",
+    "for the full guide"
+   ],
+   "sous": [
+    "The free checklist",
+    "is in my bio."
+   ],
+   "sceau": true,
+   "taille": 92
+  }
+ ]
+}

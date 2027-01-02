@@ -1,0 +1,78 @@
+{
+ "dossier_no": "108",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PIÈCE À CONVICTION",
+   "titre": [
+    "248 € à récupérer :",
+    "*vraiment* ?"
+   ],
+   "sous": "Trouve ce qui cloche. Montant fictif.",
+   "tampon": "SUSPECT"
+  },
+  {
+   "type": "piece",
+   "kicker": "LE MESSAGE (FICTIF)",
+   "titre": [
+    "« Remboursement *en attente* »"
+   ],
+   "corps": [
+    "« Vous avez droit à 248 €. Saisissez votre carte sous 48 h : impots-retour.exemple »"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "INDICE 1",
+   "titre": [
+    "Un message *inattendu*"
+   ],
+   "corps": [
+    "Il te promet de l'argent et te presse d'agir."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "INDICE 2",
+   "titre": [
+    "Un *lien* et ta carte"
+   ],
+   "corps": [
+    "On te demande tes données bancaires sur une page ouverte depuis le message."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "INDICE 3",
+   "titre": [
+    "L'*adresse*"
+   ],
+   "corps": [
+    "Elle ressemble au site officiel sans être la bonne."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "LE RÉFLEXE",
+   "titre": [
+    "Passe par *ton* espace"
+   ],
+   "corps": [
+    "Tape toi-même impots.gouv.fr et regarde dans ton espace."
+   ],
+   "items": [
+    "SMS : transfère au 33700",
+    "E-mail : signale sur Signal Spam",
+    "Carte donnée : opposition et plainte"
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Commente",
+    "*IMPOTS*"
+   ],
+   "sous": "et je t'envoie le guide en DM. Envoie ce post à tes parents."
+  }
+ ]
+}

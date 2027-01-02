@@ -1,0 +1,74 @@
+{
+ "dossier_no": "109",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "RÉGLAGES DU SOIR",
+   "titre": [
+    "L'appli payante, *gratuite* :",
+    "le piège."
+   ],
+   "sous": "3 réglages Android à vérifier.",
+   "tampon": "DÉJOUÉ"
+  },
+  {
+   "type": "piece",
+   "kicker": "LE PIÈGE",
+   "titre": [
+    "Une appli *modifiée*"
+   ],
+   "corps": [
+    "Même nom, même icône, mais le fichier a été retouché par un inconnu.",
+    "Il peut contenir un logiciel malveillant."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉGLAGE 1",
+   "titre": [
+    "Bloque les applis *inconnues*"
+   ],
+   "corps": [
+    "Cherche « Installer des applis inconnues » dans les réglages."
+   ],
+   "items": [
+    "Retire l'autorisation au navigateur",
+    "Et aux messageries"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉGLAGE 2",
+   "titre": [
+    "Active *Play Protect*"
+   ],
+   "corps": [
+    "Dans le Play Store : ta photo de profil, puis Play Protect."
+   ],
+   "items": [
+    "Lance une analyse"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "RÉGLAGE 3",
+   "titre": [
+    "Fais le *ménage*"
+   ],
+   "corps": [
+    "Désinstalle les applis prises hors boutique."
+   ],
+   "items": [
+    "Vérifie les autorisations : accessibilité, SMS, notifications"
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Commente",
+    "*APK*"
+   ],
+   "sous": "et je t'envoie le guide en DM. Enregistre ce post."
+  }
+ ]
+}

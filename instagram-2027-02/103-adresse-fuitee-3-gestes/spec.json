@@ -1,0 +1,91 @@
+{
+ "dossier_no": "103",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "RÉGLAGES DU SOIR",
+   "titre": [
+    "Ton adresse",
+    "a *fuité* ?"
+   ],
+   "sous": "3 gestes faciles à faire ce soir.",
+   "tampon": "DÉJOUÉ"
+  },
+  {
+   "type": "piece",
+   "kicker": "D'ABORD",
+   "titre": [
+    "*Vérifie*"
+   ],
+   "corps": [
+    "Tape toi-même haveibeenpwned.com.",
+    "Le site est gratuit et montre les fuites connues où ton adresse apparaît."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "GESTE 1",
+   "titre": [
+    "Change le *mot de passe*"
+   ],
+   "corps": [
+    "Celui du compte touché, puis partout où tu l'as réutilisé."
+   ],
+   "items": [
+    "Commence par ta messagerie",
+    "Un mot de passe différent par compte"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "GESTE 2",
+   "titre": [
+    "Active la *double* authentification"
+   ],
+   "corps": [
+    "Même avec ton mot de passe, il manquera le second code."
+   ],
+   "items": [
+    "Messagerie d'abord",
+    "Puis banque et réseaux sociaux"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "GESTE 3",
+   "titre": [
+    "Fouille ta *messagerie*"
+   ],
+   "corps": [
+    "Dans les réglages de ta boîte mail :"
+   ],
+   "items": [
+    "Aucune redirection inconnue",
+    "Aucun filtre que tu n'as pas créé",
+    "Ton numéro et ton adresse de secours"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "ET ENSUITE",
+   "titre": [
+    "*Méfie-toi* des messages"
+   ],
+   "corps": [
+    "Après une fuite, les arnaques semblent plus vraies."
+   ],
+   "items": [
+    "Pas de clic sur un lien inattendu",
+    "Un alias e-mail par service aide à repérer la source"
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Commente",
+    "*ALERTE*"
+   ],
+   "sous": "et je t'envoie le guide en DM. Enregistre ce post."
+  }
+ ]
+}

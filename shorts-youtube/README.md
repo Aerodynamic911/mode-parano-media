@@ -51,3 +51,18 @@ Miniatures `miniature.jpg` à ajouter à la main dans YouTube Studio (rappel pus
 | 2026-12-29 | Google : coupe la publicité personnalisée en 30 secondes | `2026-12-29-pub-personnalisee-google` | aucun | 451085271 | programmé |
 | 2026-12-31 | « C'est mon nouveau numéro » : l'arnaque du faux proche | `2026-12-31-nouveau-numero-meme-arnaque` | aucun | 451085301 | programmé |
 | 2027-01-02 | Tes photos de famille dans le cloud : 3 réflexes | `2027-01-02-photos-famille-cloud` | Proton Drive | 451085341 | programmé |
+
+## Lot de février 2027 (05/02 au 26/02, tâche du 02/01, YouTube 18h15 par le Worker)
+
+| Date | Sujet | Dossier | Proton | Id YouTube | Statut |
+|---|---|---|---|---|---|
+| 2027-02-05 | Ta box est restée comme à l'installation ? 3 réglages ce soir #Shorts | `2027-02-05-box-reglages-usine` | aucun | WeJH2EtNiHk | programmé |
+| 2027-02-08 | Trois semaines de messages, puis il demande de l'argent #Shorts | `2027-02-08-arnaque-aux-sentiments` | aucun | BzRSCOs1bTg | programmé |
+| 2027-02-10 | Un ami te demande le code reçu par SMS ? Stop #Shorts | `2027-02-10-code-whatsapp-vole` | aucun | OUea7lQCgxg | programmé |
+| 2027-02-12 | Cadeau à moitié prix : le colis qui n'arrive jamais #Shorts | `2027-02-12-fausse-boutique-cadeaux` | Proton Pass | Ry02jVMWUUA | programmé |
+| 2027-02-15 | « Amende impayée » par SMS : trouve pourquoi c'est faux #Shorts | `2027-02-15-faux-sms-amende` | aucun | GSsD_3kitaY | programmé |
+| 2027-02-17 | Tu lui as vraiment raconté ça ? Règle ChatGPT #Shorts | `2027-02-17-confidences-chatbot` | aucun | (à venir) | en attente (limite 5 envois/jour) |
+| 2027-02-19 | Le faux bouton « Télécharger » : ne tombe pas dedans #Shorts | `2027-02-19-faux-bouton-telecharger` | aucun | (à venir) | en attente (limite 5 envois/jour) |
+| 2027-02-22 | 248 € à récupérer aux impôts : vraiment ? #Shorts | `2027-02-22-faux-remboursement-impots` | aucun | (à venir) | en attente (limite 5 envois/jour) |
+| 2027-02-24 | Ton téléphone t'écoute ? Vérifie ton micro #Shorts | `2027-02-24-micro-des-applis` | aucun | (à venir) | en attente (limite 5 envois/jour) |
+| 2027-02-26 | L'appli payante offerte gratuitement : le piège #Shorts | `2027-02-26-applis-modifiees` | aucun | (à venir) | en attente (limite 5 envois/jour) |
